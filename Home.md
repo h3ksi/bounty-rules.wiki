@@ -6,7 +6,8 @@ We want to build personal analytics and AI tool for better living, buy building 
 
 We believe that graph is the future of AI and self-learning applications.
 
-Our stack proposition is:
-* [Grandstack](https://grandstack.io/) 
+Our stack proposition is [Grandstack](https://grandstack.io/)
+
+We are not fixated to this structure but first few rounds of bounty cycles will determine the base for the client side of applications. 
 
 
